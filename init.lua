@@ -678,25 +678,17 @@ require('lazy').setup({
         ts_ls = {},
         clangd = {},
         -- gopls = {},
-        pyright = {
+        ty = {
           settings = {
-            pyright = {},
-            python = {
-              analysis = {
-                typeCheckingMode = 'standard',
+            ty = {
+              configuration = {
+                rules = {
+                  ['import-not-found'] = 'ignore',
+                },
               },
             },
           },
         },
-        -- ty = {
-        --   settings = {
-        --     ty = {
-        --       rules = {
-        --         ['unresolved-import'] = 'ignore',
-        --       },
-        --     },
-        --   },
-        -- },
         ruff = {},
         cssls = {},
         jsonls = {
