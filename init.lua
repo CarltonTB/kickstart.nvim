@@ -711,7 +711,7 @@ require('lazy').setup({
         -- },
         eslint = {},
         angularls = {
-          filetypes = { 'typescript', 'html', 'typescriptreact', 'typescript.tsx' },
+          filetypes = { 'typescript', 'html', 'htmlangular', 'typescriptreact', 'typescript.tsx' },
           root_markers = { 'angular.json' },
           workspace_required = true,
         },
